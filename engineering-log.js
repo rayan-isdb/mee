@@ -32,7 +32,7 @@ var engineeringLogEntries = [
     'REST API',
     'Token-Based Authorization'
   ],
-  date: '2026-10',
+  date: '2026-11',
   result: 'Structured leave approval workflow with token validation, role-based decisions, status tracking, notifications, and approval history.',
   thumbnail: 'assets/engineering-log/images/thumbnail_for_leave.png',
   video: {
