@@ -34,12 +34,11 @@ var engineeringLogEntries = [
   ],
   date: '2026-10',
   result: 'Structured leave approval workflow with token validation, role-based decisions, status tracking, notifications, and approval history.',
-  images: [
-    {
-      src: 'assets/engineering-log/images/leave-application-workflow.png',
-      alt: 'Leave application REST API integration workflow showing token validation, Manager and HR decisions, status transitions, and notifications'
-    }
-  ]
+  thumbnail: 'assets/engineering-log/images/job-hunter-thumbnail.png',
+  video: {
+    src: 'assets/engineering-log/videos/leave-approval-video.mp4',
+    poster: 'assets/engineering-log/images/job-hunter-thumbnail.png'
+  }
 }
 ];
 
