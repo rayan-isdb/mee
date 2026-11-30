@@ -37,7 +37,7 @@ var engineeringLogEntries = [
   thumbnail: 'assets/engineering-log/images/job-hunter-thumbnail.png',
   video: {
     src: 'assets/engineering-log/videos/leave-approval-video.mp4',
-    poster: 'assets/engineering-log/images/job-hunter-thumbnail.png'
+    poster: 'assets/engineering-log/images/thumbnail_for_leave.png'
   }
 }
 ];
