@@ -42,7 +42,7 @@
     },
     {
       id: 'tradebondhon-secure-personal-chat',
-      title: 'TradeBondhon — Secure Personal Chat Module',
+      title: 'TradeBondhon — Secure Personal Chat Module in Apex',
       description: 'Designed and integrated a secure, real-time private messaging module directly into the TradeBondhon Sales & Distribution Management (SDM) application, enabling authenticated users to communicate within the existing business platform.',
       category: 'Oracle APEX',
       technologies: [
