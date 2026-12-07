@@ -38,7 +38,29 @@ var engineeringLogEntries = [
   video: {
     src: 'assets/engineering-log/videos/leave-approval-video.mp4',
     poster: 'assets/engineering-log/images/thumbnail_for_leave.png'
+  },
+{
+  id: 'tradebondhon-secure-personal-chat',
+  title: 'TradeBondhon — Secure Personal Chat Module',
+  description: 'Designed and integrated a secure, real-time private messaging module directly into the TradeBondhon Sales & Distribution Management (SDM) application, enabling authenticated users to communicate within the existing business platform.',
+  category: 'Oracle APEX',
+  technologies: [
+    'Oracle APEX 26.2',
+    'Oracle Database',
+    'Oracle PL/SQL',
+    'JavaScript',
+    'AJAX',
+    'APEX_JSON',
+    'Session-Based Authentication'
+  ],
+  date: '2026-12',
+  result: 'Integrated application-level private messaging with server-side user authentication, conversation membership validation, profile photo support, unread message tracking, automatic message synchronization, and a floating chat launcher on the SDM dashboard.',
+  thumbnail: 'assets/engineering-log/images/secure-chat-thumbnail.png',
+  video: {
+    src: 'assets/engineering-log/videos/secure-chat.mp4',
+    poster: 'assets/engineering-log/images/secure-chat-thumbnail.png'
   }
+}
 }
 ];
 
