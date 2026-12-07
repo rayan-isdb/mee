@@ -1,70 +1,69 @@
 /* Engineering Log — self-contained (IIFE). Only touches #engineering-log and its own #el-lightbox. */
 (function () {
   'use strict';
-  
+
   var CATEGORIES = ['All', 'Oracle SQL', 'PL/SQL', 'Oracle APEX', 'Frontend', 'Automation', 'API Integration', 'Database', 'Other'];
 
- 
-var engineeringLogEntries = [
-{
-  id: 'job-hunter-workflow',
-  title: 'Personal AI Job Hunter',
-  description: 'An automated workflow for discovering relevant job opportunities and streamlining job-search activities.',
-  category: 'Automation',
-  technologies: ['n8n', 'Docker', 'Oracle Database', 'Telegram'],
-  date: '2026-10',
-  result: 'Job Hunter workflow demonstration.',
-  thumbnail: 'assets/engineering-log/images/job-hunter-thumbnail.png',
-  video: {
-    src: 'assets/engineering-log/videos/job-hunter.mp4',
-    poster: 'assets/engineering-log/images/job-hunter-thumbnail.png'
-  }
-},
-  {
-  id: 'leave-application-rest-api',
-  title: 'Leave Application — REST API Integration',
-  description: 'Implemented a token-based leave approval workflow using Oracle REST Data Services (ORDS), with role-specific Manager and HR decisions, approval status transitions, token generation, email notifications, and history logging.',
-  category: 'API Integration',
-  technologies: [
-    'Oracle APEX',
-    'Oracle PL/SQL',
-    'ORDS',
-    'REST API',
-    'Token-Based Authorization'
-  ],
-  date: '2026-11',
-  result: 'Structured leave approval workflow with token validation, role-based decisions, status tracking, notifications, and approval history.',
-  thumbnail: 'assets/engineering-log/images/thumbnail_for_leave.png',
-  video: {
-    src: 'assets/engineering-log/videos/leave-approval-video.mp4',
-    poster: 'assets/engineering-log/images/thumbnail_for_leave.png'
-  },
-{
-  id: 'tradebondhon-secure-personal-chat',
-  title: 'TradeBondhon — Secure Personal Chat Module',
-  description: 'Designed and integrated a secure, real-time private messaging module directly into the TradeBondhon Sales & Distribution Management (SDM) application, enabling authenticated users to communicate within the existing business platform.',
-  category: 'Oracle APEX',
-  technologies: [
-    'Oracle APEX 26.2',
-    'Oracle Database',
-    'Oracle PL/SQL',
-    'JavaScript',
-    'AJAX',
-    'APEX_JSON',
-    'Session-Based Authentication'
-  ],
-  date: '2026-12',
-  result: 'Integrated application-level private messaging with server-side user authentication, conversation membership validation, profile photo support, unread message tracking, automatic message synchronization, and a floating chat launcher on the SDM dashboard.',
-  thumbnail: 'assets/engineering-log/images/secure-chat-thumbnail.png',
-  video: {
-    src: 'assets/engineering-log/videos/secure-chat.mp4',
-    poster: 'assets/engineering-log/images/secure-chat-thumbnail.png'
-  }
-}
-}
-];
+  var engineeringLogEntries = [
+    {
+      id: 'job-hunter-workflow',
+      title: 'Personal AI Job Hunter',
+      description: 'An automated workflow for discovering relevant job opportunities and streamlining job-search activities.',
+      category: 'Automation',
+      technologies: ['n8n', 'Docker', 'Oracle Database', 'Telegram'],
+      date: '2026-10',
+      result: 'Job Hunter workflow demonstration.',
+      thumbnail: 'assets/engineering-log/images/job-hunter-thumbnail.png',
+      video: {
+        src: 'assets/engineering-log/videos/job-hunter.mp4',
+        poster: 'assets/engineering-log/images/job-hunter-thumbnail.png'
+      }
+    },
+    {
+      id: 'leave-application-rest-api',
+      title: 'Leave Application — REST API Integration',
+      description: 'Implemented a token-based leave approval workflow using Oracle REST Data Services (ORDS), with role-specific Manager and HR decisions, approval status transitions, token generation, email notifications, and history logging.',
+      category: 'API Integration',
+      technologies: [
+        'Oracle APEX',
+        'Oracle PL/SQL',
+        'ORDS',
+        'REST API',
+        'Token-Based Authorization'
+      ],
+      date: '2026-11',
+      result: 'Structured leave approval workflow with token validation, role-based decisions, status tracking, notifications, and approval history.',
+      thumbnail: 'assets/engineering-log/images/thumbnail_for_leave.png',
+      video: {
+        src: 'assets/engineering-log/videos/leave-approval-video.mp4',
+        poster: 'assets/engineering-log/images/thumbnail_for_leave.png'
+      }
+    },
+    {
+      id: 'tradebondhon-secure-personal-chat',
+      title: 'TradeBondhon — Secure Personal Chat Module',
+      description: 'Designed and integrated a secure, real-time private messaging module directly into the TradeBondhon Sales & Distribution Management (SDM) application, enabling authenticated users to communicate within the existing business platform.',
+      category: 'Oracle APEX',
+      technologies: [
+        'Oracle APEX 26.2',
+        'Oracle Database',
+        'Oracle PL/SQL',
+        'JavaScript',
+        'AJAX',
+        'APEX_JSON',
+        'Session-Based Authentication'
+      ],
+      date: '2026-12',
+      result: 'Integrated application-level private messaging with server-side user authentication, conversation membership validation, profile photo support, unread message tracking, automatic message synchronization, and a floating chat launcher on the SDM dashboard.',
+      thumbnail: 'assets/engineering-log/images/secure-chat-thumbnail.png',
+      video: {
+        src: 'assets/engineering-log/videos/secure-chat.mp4',
+        poster: 'assets/engineering-log/images/secure-chat-thumbnail.png'
+      }
+    }
+  ];
 
-
+})();
 
   /* ================= rendering & interaction ================= */
   var root = document.getElementById('engineering-log');
